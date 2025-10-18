@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="40" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0, 30)">
+    <text font-family="Arial" font-size="28" font-weight="bold" letter-spacing="-0.5">
+      <tspan fill="#3566CC">in</tspan>
+      <tspan fill="#FFD700" dx="-1">K</tspan>
+      <tspan fill="#3566CC">stall</tspan>
+    </text>
+  </g>
+  <path d="M45 8 L55 20 L45 32" stroke="#FFD700" stroke-width="2.5" fill="none"/>
+</svg>
